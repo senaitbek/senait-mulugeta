@@ -1,0 +1,2 @@
+# senait-mulugeta
+project python
